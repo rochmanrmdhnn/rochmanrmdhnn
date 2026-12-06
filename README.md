@@ -11,8 +11,8 @@
   separate contracts on one of Indonesia's largest banks' digital
   products. Proposed, planned and led a NestJS→Go migration at one of
   Indonesia's largest telcos to improve resource efficiency and
-  resilience under peak traffic. Founder &
-  Product Engineer of Skolain, a school management platform; Engineering
+  resilience under peak traffic. Founder of
+  Skolain, a school management platform; Engineering
   Manager & AI Trainer at an identity technology company; Technology
   Partner & AI Trainer at a multi-brand beauty group; AI Trainer to
   business owners. 1st place, SEAMEO SEAMOLEC Southeast Asia Creative
@@ -44,7 +44,7 @@
 
 **I help Indonesian business owners grow with AI and well-built systems.** I came up through engineering and have spent 6+ years building systems that a lot of people depend on — banks, hospitals, a telco, ministries, and now schools. Because the technical background is real (Golang, Rust, infrastructure), I can price a decision up front instead of discovering the cost after the team has already built it.
 
-- 🏫 **Founder & Product Engineer** at **[Skolain](https://skolain.id)** — a school management platform I founded and have built and owned end to end since June 2026
+- 🏫 **Founder** of **[Skolain](https://skolain.id)** — a school management platform I have built and owned end to end since June 2026
 - 🧭 **Engineering Manager & AI Trainer** at an **identity technology company** serving banks, government agencies and telcos, since December 2026
 - 🤝 **AI Trainer** to business owners: I solve the work that repeats in their business with AI workflows, and train the owner until they can build and change those workflows themselves. Also **Technology Partner & AI Trainer** at a multi-brand beauty group
 - 🏦 Contracted **three separate times** by one of Indonesia's largest banks, rising to Senior Software Engineer
@@ -130,7 +130,7 @@ Most of what I've built lives in company and client repositories — closed, as 
 
 | Product | What it is | My role |
 |---|---|---|
-| 🏫 [**Skolain**](https://omanlabs.tech/#skolain) | School platform: computer-based exams, LMS, attendance, national student-data integration, report cards | Founder & Product Engineer |
+| 🏫 [**Skolain**](https://omanlabs.tech/#skolain) | School platform: computer-based exams, LMS, attendance, national student-data integration, report cards | Founder |
 | 👥 [**National HRIS**](https://omanlabs.tech/#hris) | HR system for a national HR services company — steady when 50,000 people clock in at once | Architecture + on-premises infrastructure |
 | 🏥 [**Hospital HSE**](https://omanlabs.tech/#rumahsakit) | Mission-critical safety system across every unit of a large private hospital network | Software Architect, 6 engineers |
 | ⚙️ [**Omnichannel platform**](https://omanlabs.tech/#omnichannel) | NestJS → Golang backend migration at a large telco, focused on resource efficiency and peak-traffic resilience | Proposed it, planned it, led it |
