@@ -45,10 +45,10 @@
 
 | Role | Where | Since |
 |:--|:--|:--|
-| **Founder** | [Skolain](https://skolain.id), a school management platform I have built and owned end to end | June 2026 |
-| **Engineering Manager & AI Trainer** | An identity technology company serving banks, government agencies and telcos | December 2026 |
+| **Founder** | [Skolain](https://skolain.id), a school management platform | Jun 2026 |
+| **Engineering Manager & AI Trainer** | An identity technology company serving banks, government agencies and telcos | Dec 2026 |
 | **Technology Partner & AI Trainer** | A multi-brand beauty group | May 2026 |
-| **AI Trainer** | Business owners | August 2026 |
+| **AI Trainer** | Business owners | Aug 2026 |
 
 As an AI trainer I work the way a forward deployed engineer does: I solve the work that repeats in a business with AI workflows, and train the owner until they can build and change those workflows themselves.
 
@@ -63,34 +63,34 @@ As an AI trainer I work the way a forward deployed engineer does: I solve the wo
     <td align="center" width="33%">
       <h3>50,000+</h3>
       active users<br/>
-      <sub>National HRIS: architecture and the on-premises infrastructure</sub>
+      <sub>National HRIS I architected</sub>
     </td>
     <td align="center" width="33%">
       <h3>1,600+</h3>
       active users<br/>
-      <sub>Skolain, built from zero since June 2026</sub>
+      <sub>Skolain, built from zero</sub>
     </td>
     <td align="center" width="33%">
       <h3>500+</h3>
       daily users<br/>
-      <sub>Hospital safety system, leading 6 engineers</sub>
+      <sub>Hospital safety system, led 6 engineers</sub>
     </td>
   </tr>
   <tr>
     <td align="center">
       <h3>3</h3>
       separate contracts<br/>
-      <sub>One of Indonesia's largest banks, up to Senior Software Engineer</sub>
+      <sub>At one of Indonesia's largest banks</sub>
     </td>
     <td align="center">
       <h3>7 → 30+</h3>
-      engineers<br/>
-      <sub>A team I helped grow as Lead Software Engineer</sub>
+      engineers on the team<br/>
+      <sub>A team I grew as Lead Software Engineer</sub>
     </td>
     <td align="center">
       <h3>6+</h3>
-      years<br/>
-      <sub>Building production systems since 2020</sub>
+      years in production<br/>
+      <sub>Building systems since 2020</sub>
     </td>
   </tr>
 </table>
