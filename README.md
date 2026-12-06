@@ -12,9 +12,11 @@
   products. Proposed, planned and led a NestJS→Go migration at one of
   Indonesia's largest telcos to improve resource efficiency and
   resilience under peak traffic. Founder &
-  Product Engineer of Skolain, a school management platform; Technology
-  Partner at a multi-brand beauty group; AI learning partner to business
-  owners. 1st place, SEAMEO SEAMOLEC Southeast Asia Creative Camp 2019.
+  Product Engineer of Skolain, a school management platform; Engineering
+  Manager & AI Trainer at an identity technology company; Technology
+  Partner & AI Trainer at a multi-brand beauty group; AI Trainer to
+  business owners. 1st place, SEAMEO SEAMOLEC Southeast Asia Creative
+  Camp 2019.
   B.Sc. Information Systems, BINUS (3.85 GPA, Magna Cum Laude, 2026).
   Vocational school graduate, SMKN 26 Jakarta.
   Contact: rochmanramadhani12@gmail.com · https://omanlabs.tech
@@ -43,7 +45,8 @@
 **I help Indonesian business owners grow with AI and well-built systems.** I came up through engineering and have spent 6+ years building systems that a lot of people depend on — banks, hospitals, a telco, ministries, and now schools. Because the technical background is real (Golang, Rust, infrastructure), I can price a decision up front instead of discovering the cost after the team has already built it.
 
 - 🏫 **Founder & Product Engineer** at **[Skolain](https://skolain.id)** — a school management platform I founded and have built and owned end to end since June 2026
-- 🤝 **Technology Partner** at a **multi-brand beauty group**, and **AI learning partner** to business owners: we find the use cases that pay off together, and I stay until the team runs them on its own
+- 🧭 **Engineering Manager & AI Trainer** at an **identity technology company** serving banks, government agencies and telcos, since December 2026
+- 🤝 **AI Trainer** to business owners: I solve the work that repeats in their business with AI workflows, and train the owner until they can build and change those workflows themselves. Also **Technology Partner & AI Trainer** at a multi-brand beauty group
 - 🏦 Contracted **three separate times** by one of Indonesia's largest banks, rising to Senior Software Engineer
 - ⚙️ Proposed, planned and led a **NestJS → Go migration** at one of Indonesia's largest telcos to improve resource efficiency and resilience under peak traffic
 - ✈️ Built **FRAMES** with the Faculty of Medicine, Universitas Indonesia and **Garuda Indonesia Training Center** — fatigue-risk self-assessment for flight crew
@@ -149,7 +152,7 @@ Most of what I've built lives in company and client repositories — closed, as 
 ## 🎓 Outside the day job
 
 - 🎤 Speaker, **"Unlocking the Future: Coding, AI & Personal Branding"** — two-day seminar at SMK Jakarta Pusat 1 with TechPedia, August 2026
-- 🤝 **AI learning partner** to business owners, and **Technology Partner** at a multi-brand beauty group
+- 🤝 **AI Trainer** to business owners, and **Technology Partner & AI Trainer** at a multi-brand beauty group
 - 🏅 **Ranked first in the Supporter category** — internal "Support System" programme at one of Indonesia's largest banks, March 2025 period
 - 🏆 **1st place** at the SEAMEO SEAMOLEC Southeast Asia Creative Camp 2019 with **Smart Green Garden**, an automatic IoT plant-watering system; at Kamp Kreatif SMK Indonesia 2019 (Ministry of Education) with **Ngajar**; and at PermataYouthPreneur 2020 with **Bayar**, a fintech app
 - 📚 I'm a vocational school graduate myself. The material I teach students is the material I wish I'd had
