@@ -45,10 +45,10 @@
 
 | Role | Where | Since |
 |:--|:--|:--|
-| **Founder** | [Skolain](https://skolain.id), a school management platform | Jun 2026 |
-| **Engineering Manager & AI Trainer** | An identity technology company serving banks, government agencies and telcos | Dec 2026 |
-| **Technology Partner & AI Trainer** | A multi-brand beauty group | May 2026 |
-| **AI Trainer** | Business owners | Aug 2026 |
+| **Founder** | [Skolain](https://skolain.id), a school management platform | Jun&nbsp;2026 |
+| **Engineering Manager & AI Trainer** | An identity technology company serving banks, government agencies and telcos | Dec&nbsp;2026 |
+| **Technology Partner & AI Trainer** | A multi-brand beauty group | May&nbsp;2026 |
+| **AI Trainer** | Business owners | Aug&nbsp;2026 |
 
 As an AI trainer I work the way a forward deployed engineer does: I solve the work that repeats in a business with AI workflows, and train the owner until they can build and change those workflows themselves.
 
@@ -58,6 +58,7 @@ As an AI trainer I work the way a forward deployed engineer does: I solve the wo
 
 ## 🧭 Scale I've worked at
 
+<div align="center">
 <table>
   <tr>
     <td align="center" width="33%">
@@ -73,7 +74,7 @@ As an AI trainer I work the way a forward deployed engineer does: I solve the wo
     <td align="center" width="33%">
       <h3>500+</h3>
       daily users<br/>
-      <sub>Hospital safety system, led 6 engineers</sub>
+      <sub>Hospital system, led 6 engineers</sub>
     </td>
   </tr>
   <tr>
@@ -85,7 +86,7 @@ As an AI trainer I work the way a forward deployed engineer does: I solve the wo
     <td align="center">
       <h3>7 → 30+</h3>
       engineers on the team<br/>
-      <sub>A team I grew as Lead Software Engineer</sub>
+      <sub>A team I led and grew</sub>
     </td>
     <td align="center">
       <h3>6+</h3>
@@ -94,6 +95,7 @@ As an AI trainer I work the way a forward deployed engineer does: I solve the wo
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
