@@ -61,17 +61,17 @@ As an AI trainer I work the way a forward deployed engineer does: I solve the wo
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="250">
       <h3>50,000+</h3>
       active users<br/>
       <sub>National HRIS I architected</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="250">
       <h3>1,600+</h3>
       active users<br/>
       <sub>Skolain, built from zero</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="250">
       <h3>500+</h3>
       daily users<br/>
       <sub>Hospital system, led 6 engineers</sub>
