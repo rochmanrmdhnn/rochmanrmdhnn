@@ -11,7 +11,7 @@
   products. Proposed, planned and led a NestJS → Go migration at one of
   Indonesia's largest telcos to improve resource efficiency and
   resilience under peak traffic. Founder of Skolain, a school management
-  platform; Interim CTO at an identity technology company and IT & AI
+  platform; CTO at an identity technology company and IT & AI
   Manager at its group; Technology Partner & AI Trainer at a multi-brand beauty group;
   AI Trainer to business owners. 1st place, SEAMEO SEAMOLEC Southeast
   Asia Creative Camp 2019.
@@ -46,7 +46,7 @@
 | Role | Where | Since |
 |:--|:--|:--|
 | **Founder** | [Skolain](https://skolain.id), a school management platform | Jun&nbsp;2026 |
-| **Interim CTO** | An identity technology company serving banks, government agencies and telcos | Dec&nbsp;2026 |
+| **CTO** | An identity technology company serving banks, government agencies and telcos | Dec&nbsp;2026 |
 | **IT & AI Manager** | The group behind that company | Dec&nbsp;2026 |
 | **Technology Partner & AI Trainer** | A multi-brand beauty group | May&nbsp;2026 |
 | **AI Trainer** | Business owners | Aug&nbsp;2026 |
